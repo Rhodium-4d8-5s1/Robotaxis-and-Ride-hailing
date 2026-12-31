@@ -1,0 +1,13 @@
+Month,TotalTrips,TotalVMTPeriod1,TotalVMTPeriod2,TotalVMTPeriod3,source
+1,550457,1430498.32,416489.71,1634709.90,Waymo_Selected_CPUC_Files/files/Waymo_Driverless_Deployment_2025_Q1/driverless/PSG0038152_2025_05_AV_Month-Level_Part0.csv
+2,559569,1326808.24,418558.69,1740554.80,Waymo_Selected_CPUC_Files/files/Waymo_Driverless_Deployment_2025_Q1/driverless/PSG0038152_2025_05_AV_Month-Level_Part0.csv
+3,708180,1466872.84,541715.75,2257392.91,Waymo_Selected_CPUC_Files/files/Waymo_Driverless_Deployment_2025_Q1/driverless/PSG0038152_2025_05_AV_Month-Level_Part0.csv
+4,776058,1625253.10,614311.15,2544921.07,Waymo_Selected_CPUC_Files/files/Waymo_Deployment_2025Q2/driverless/PSG0038152_2025_08_AV__Month_Level-Deployment.csv
+5,875592,1639516.28,727848.72,2968760.62,Waymo_Selected_CPUC_Files/files/Waymo_Deployment_2025Q2/driverless/PSG0038152_2025_08_AV__Month_Level-Deployment.csv
+6,583262,1002305.79,542180.05,2022645.87,Waymo_Selected_CPUC_Files/files/Waymo_Deployment_2025Q2/driverless/PSG0038152_2025_08_AV__Month_Level-Deployment.csv
+7,778812,1401926.61,737279.32,2736304.11,Waymo_Selected_CPUC_Files/files/Waymo_Deployment_2025Q3/driverless/PSG0038152_2025_11_AV_Month_Level-Deployment.csv
+8,880643,1530887.64,872475.66,3168499.50,Waymo_Selected_CPUC_Files/files/Waymo_Deployment_2025Q3/driverless/PSG0038152_2025_11_AV_Month_Level-Deployment.csv
+9,1016546,1959565.56,948147.30,3660237.69,Waymo_Selected_CPUC_Files/files/Waymo_Deployment_2025Q3/driverless/PSG0038152_2025_11_AV_Month_Level-Deployment.csv
+10,1217872,2384235.06,1083887.13,4433897.10,Waymo_Selected_CPUC_Files/files/Waymo_Deployment_2025Q4/driverless/PSG0038152_2026_02_AV_Month-Level_Part0-Deployment.csv
+11,1273473,2632990.33,1081599.85,4699511.80,Waymo_Selected_CPUC_Files/files/Waymo_Deployment_2025Q4/driverless/PSG0038152_2026_02_AV_Month-Level_Part0-Deployment.csv
+12,1257187,2612245.17,1044598.13,4763283.55,Waymo_Selected_CPUC_Files/files/Waymo_Deployment_2025Q4/driverless/PSG0038152_2026_02_AV_Month-Level_Part0-Deployment.csv
